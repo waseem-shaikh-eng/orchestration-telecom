@@ -1,0 +1,1164 @@
+[INFO] 2025-07-16 13:17:38,622 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-16 13:17:55,376 django.utils.autoreload: Watching for file changes with StatReloader
+[ERROR] 2025-07-16 13:18:03,064 django.request: Internal Server Error: /api/dislogin
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedTable: relation "silk_request" does not exist
+LINE 1: INSERT INTO "silk_request" ("id", "path", "query_params", "r...
+                    ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/middleware.py", line 86, in __call__
+    self.process_request(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/middleware.py", line 142, in process_request
+    request_model = RequestModelFactory(request).construct_request_model()
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/model_factory.py", line 231, in construct_request_model
+    request_model = models.Request.objects.create(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 658, in create
+    obj.save(force_insert=True, using=self.db)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/models.py", line 195, in save
+    super().save(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 814, in save
+    self.save_base(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 877, in save_base
+    updated = self._save_table(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 1020, in _save_table
+    results = self._do_insert(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 1061, in _do_insert
+    return manager._insert(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 1805, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/sql/compiler.py", line 1822, in execute_sql
+    cursor.execute(sql, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: relation "silk_request" does not exist
+LINE 1: INSERT INTO "silk_request" ("id", "path", "query_params", "r...
+                    ^
+
+[ERROR] 2025-07-16 13:18:03,069 django.server: "POST /api/dislogin HTTP/1.1" 500 145
+[ERROR] 2025-07-16 13:18:08,150 django.request: Internal Server Error: /api/dislogin
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedTable: relation "silk_request" does not exist
+LINE 1: INSERT INTO "silk_request" ("id", "path", "query_params", "r...
+                    ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/middleware.py", line 86, in __call__
+    self.process_request(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/middleware.py", line 142, in process_request
+    request_model = RequestModelFactory(request).construct_request_model()
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/model_factory.py", line 231, in construct_request_model
+    request_model = models.Request.objects.create(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 658, in create
+    obj.save(force_insert=True, using=self.db)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/models.py", line 195, in save
+    super().save(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 814, in save
+    self.save_base(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 877, in save_base
+    updated = self._save_table(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 1020, in _save_table
+    results = self._do_insert(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 1061, in _do_insert
+    return manager._insert(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 1805, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/sql/compiler.py", line 1822, in execute_sql
+    cursor.execute(sql, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: relation "silk_request" does not exist
+LINE 1: INSERT INTO "silk_request" ("id", "path", "query_params", "r...
+                    ^
+
+[ERROR] 2025-07-16 13:18:08,153 django.server: "POST /api/dislogin HTTP/1.1" 500 145
+[INFO] 2025-07-16 13:18:41,965 django.utils.autoreload: Watching for file changes with StatReloader
+[ERROR] 2025-07-16 13:18:44,398 django.request: Internal Server Error: /api/dislogin
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedColumn: column Authentication_user.negative_balance_limit does not exist
+LINE 1: ..._user"."expiryDate", "Authentication_user"."anb", "Authentic...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 89, in execute_sql
+    return self._execute_sql(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/sql/compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: column Authentication_user.negative_balance_limit does not exist
+LINE 1: ..._user"."expiryDate", "Authentication_user"."anb", "Authentic...
+                                                             ^
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedColumn: column Authentication_user.negative_balance_limit does not exist
+LINE 1: ..._user"."expiryDate", "Authentication_user"."anb", "Authentic...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/views.py", line 44, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 227, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 429, in run_validation
+    value = self.validate(value)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/Authentication/Serializer.py", line 86, in validate
+    data = super().validate(attrs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/serializers.py", line 54, in validate
+    self.user = authenticate(**authenticate_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/decorators/debug.py", line 42, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/__init__.py", line 77, in authenticate
+    user = backend.authenticate(request, **credentials)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/backends.py", line 46, in authenticate
+    user = UserModel._default_manager.get_by_natural_key(username)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 54, in get_by_natural_key
+    return self.get(**{self.model.USERNAME_FIELD: username})
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 633, in get
+    num = len(clone)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 380, in __len__
+    self._fetch_all()
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 1881, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 96, in execute_sql
+    query_dict['analysis'] = _explain_query(self.connection, q, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 58, in _explain_query
+    cur.execute(prefixed_query, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: column Authentication_user.negative_balance_limit does not exist
+LINE 1: ..._user"."expiryDate", "Authentication_user"."anb", "Authentic...
+                                                             ^
+
+[ERROR] 2025-07-16 13:18:44,414 django.server: "POST /api/dislogin HTTP/1.1" 500 145
+[INFO] 2025-07-16 23:39:39,689 django.utils.autoreload: Watching for file changes with StatReloader
+[ERROR] 2025-07-16 23:39:45,792 django.request: Internal Server Error: /api/dislogin
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedColumn: column Authentication_user.negative_balance_limit does not exist
+LINE 1: ..._user"."expiryDate", "Authentication_user"."anb", "Authentic...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 89, in execute_sql
+    return self._execute_sql(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/sql/compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: column Authentication_user.negative_balance_limit does not exist
+LINE 1: ..._user"."expiryDate", "Authentication_user"."anb", "Authentic...
+                                                             ^
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedColumn: column Authentication_user.negative_balance_limit does not exist
+LINE 1: ..._user"."expiryDate", "Authentication_user"."anb", "Authentic...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/views.py", line 44, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 227, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 429, in run_validation
+    value = self.validate(value)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/Authentication/Serializer.py", line 86, in validate
+    data = super().validate(attrs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/serializers.py", line 54, in validate
+    self.user = authenticate(**authenticate_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/decorators/debug.py", line 42, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/__init__.py", line 77, in authenticate
+    user = backend.authenticate(request, **credentials)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/backends.py", line 46, in authenticate
+    user = UserModel._default_manager.get_by_natural_key(username)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 54, in get_by_natural_key
+    return self.get(**{self.model.USERNAME_FIELD: username})
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 633, in get
+    num = len(clone)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 380, in __len__
+    self._fetch_all()
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 1881, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 96, in execute_sql
+    query_dict['analysis'] = _explain_query(self.connection, q, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 58, in _explain_query
+    cur.execute(prefixed_query, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: column Authentication_user.negative_balance_limit does not exist
+LINE 1: ..._user"."expiryDate", "Authentication_user"."anb", "Authentic...
+                                                             ^
+
+[ERROR] 2025-07-16 23:39:45,813 django.server: "POST /api/dislogin HTTP/1.1" 500 145
+[INFO] 2025-07-16 23:55:30,259 django.utils.autoreload: /Users/waseemakram/Documents/Work/mobile-topup/Authentication/models.py changed, reloading.
+[INFO] 2025-07-16 23:55:31,213 django.utils.autoreload: Watching for file changes with StatReloader
+[ERROR] 2025-07-16 23:55:35,680 django.request: Internal Server Error: /api/dislogin
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedColumn: column Authentication_user.is_mxn_wallet does not exist
+LINE 1: ...s_2fa", "Authentication_user"."is_2fa_activated", "Authentic...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 89, in execute_sql
+    return self._execute_sql(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/sql/compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: column Authentication_user.is_mxn_wallet does not exist
+LINE 1: ...s_2fa", "Authentication_user"."is_2fa_activated", "Authentic...
+                                                             ^
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedColumn: column Authentication_user.is_mxn_wallet does not exist
+LINE 1: ...s_2fa", "Authentication_user"."is_2fa_activated", "Authentic...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/views.py", line 44, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 227, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 429, in run_validation
+    value = self.validate(value)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/Authentication/Serializer.py", line 86, in validate
+    data = super().validate(attrs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/serializers.py", line 54, in validate
+    self.user = authenticate(**authenticate_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/decorators/debug.py", line 42, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/__init__.py", line 77, in authenticate
+    user = backend.authenticate(request, **credentials)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/backends.py", line 46, in authenticate
+    user = UserModel._default_manager.get_by_natural_key(username)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 54, in get_by_natural_key
+    return self.get(**{self.model.USERNAME_FIELD: username})
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 633, in get
+    num = len(clone)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 380, in __len__
+    self._fetch_all()
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 1881, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 96, in execute_sql
+    query_dict['analysis'] = _explain_query(self.connection, q, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 58, in _explain_query
+    cur.execute(prefixed_query, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: column Authentication_user.is_mxn_wallet does not exist
+LINE 1: ...s_2fa", "Authentication_user"."is_2fa_activated", "Authentic...
+                                                             ^
+
+[ERROR] 2025-07-16 23:55:35,694 django.server: "POST /api/dislogin HTTP/1.1" 500 145
+[ERROR] 2025-07-17 00:03:39,784 django.request: Internal Server Error: /api/dislogin
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedColumn: column Authentication_user.is_mxn_wallet does not exist
+LINE 1: ...s_2fa", "Authentication_user"."is_2fa_activated", "Authentic...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 89, in execute_sql
+    return self._execute_sql(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/sql/compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: column Authentication_user.is_mxn_wallet does not exist
+LINE 1: ...s_2fa", "Authentication_user"."is_2fa_activated", "Authentic...
+                                                             ^
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedColumn: column Authentication_user.is_mxn_wallet does not exist
+LINE 1: ...s_2fa", "Authentication_user"."is_2fa_activated", "Authentic...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/views.py", line 44, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 227, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 429, in run_validation
+    value = self.validate(value)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/Authentication/Serializer.py", line 86, in validate
+    data = super().validate(attrs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/serializers.py", line 54, in validate
+    self.user = authenticate(**authenticate_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/decorators/debug.py", line 42, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/__init__.py", line 77, in authenticate
+    user = backend.authenticate(request, **credentials)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/backends.py", line 46, in authenticate
+    user = UserModel._default_manager.get_by_natural_key(username)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 54, in get_by_natural_key
+    return self.get(**{self.model.USERNAME_FIELD: username})
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 633, in get
+    num = len(clone)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 380, in __len__
+    self._fetch_all()
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 1881, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 96, in execute_sql
+    query_dict['analysis'] = _explain_query(self.connection, q, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 58, in _explain_query
+    cur.execute(prefixed_query, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: column Authentication_user.is_mxn_wallet does not exist
+LINE 1: ...s_2fa", "Authentication_user"."is_2fa_activated", "Authentic...
+                                                             ^
+
+[ERROR] 2025-07-17 00:03:39,792 django.server: "POST /api/dislogin HTTP/1.1" 500 145
+[INFO] 2025-07-17 00:04:17,464 django.utils.autoreload: /Users/waseemakram/Documents/Work/mobile-topup/Authentication/models.py changed, reloading.
+[INFO] 2025-07-17 00:04:17,997 django.utils.autoreload: Watching for file changes with StatReloader
+[ERROR] 2025-07-17 00:04:19,842 django.request: Internal Server Error: /api/dislogin
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedColumn: column Authentication_user.latest_access_token does not exist
+LINE 1: ...ivated", "Authentication_user"."total_trans_amt", "Authentic...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 89, in execute_sql
+    return self._execute_sql(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/sql/compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: column Authentication_user.latest_access_token does not exist
+LINE 1: ...ivated", "Authentication_user"."total_trans_amt", "Authentic...
+                                                             ^
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedColumn: column Authentication_user.latest_access_token does not exist
+LINE 1: ...ivated", "Authentication_user"."total_trans_amt", "Authentic...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/views.py", line 44, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 227, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 429, in run_validation
+    value = self.validate(value)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/Authentication/Serializer.py", line 86, in validate
+    data = super().validate(attrs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/serializers.py", line 54, in validate
+    self.user = authenticate(**authenticate_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/decorators/debug.py", line 42, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/__init__.py", line 77, in authenticate
+    user = backend.authenticate(request, **credentials)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/backends.py", line 46, in authenticate
+    user = UserModel._default_manager.get_by_natural_key(username)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 54, in get_by_natural_key
+    return self.get(**{self.model.USERNAME_FIELD: username})
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 633, in get
+    num = len(clone)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 380, in __len__
+    self._fetch_all()
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 1881, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 96, in execute_sql
+    query_dict['analysis'] = _explain_query(self.connection, q, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 58, in _explain_query
+    cur.execute(prefixed_query, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: column Authentication_user.latest_access_token does not exist
+LINE 1: ...ivated", "Authentication_user"."total_trans_amt", "Authentic...
+                                                             ^
+
+[ERROR] 2025-07-17 00:04:19,854 django.server: "POST /api/dislogin HTTP/1.1" 500 145
+[INFO] 2025-07-17 00:04:26,559 django.utils.autoreload: /Users/waseemakram/Documents/Work/mobile-topup/Authentication/models.py changed, reloading.
+[INFO] 2025-07-17 00:04:27,040 django.utils.autoreload: Watching for file changes with StatReloader
+[WARNING] 2025-07-17 00:04:29,442 django.request: Unauthorized: /api/dislogin
+[WARNING] 2025-07-17 00:04:29,442 django.server: "POST /api/dislogin HTTP/1.1" 401 63
+[ERROR] 2025-07-17 00:32:43,125 django.request: Internal Server Error: /api/dislogin
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/views.py", line 44, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 227, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 429, in run_validation
+    value = self.validate(value)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/Authentication/Serializer.py", line 105, in validate
+    self.user.save(update_fields=['latest_refresh_token', 'latest_access_token'])
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 76, in save
+    super().save(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 797, in save
+    raise ValueError(
+ValueError: The following fields do not exist in this model, are m2m fields, or are non-concrete fields: latest_refresh_token, latest_access_token
+[ERROR] 2025-07-17 00:32:43,154 django.server: "POST /api/dislogin HTTP/1.1" 500 145
+[INFO] 2025-07-17 00:59:59,715 django.utils.autoreload: Watching for file changes with StatReloader
+[ERROR] 2025-07-17 01:00:07,626 django.request: Internal Server Error: /api/dislogin
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedTable: relation "silk_request" does not exist
+LINE 1: INSERT INTO "silk_request" ("id", "path", "query_params", "r...
+                    ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/middleware.py", line 86, in __call__
+    self.process_request(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/middleware.py", line 142, in process_request
+    request_model = RequestModelFactory(request).construct_request_model()
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/model_factory.py", line 231, in construct_request_model
+    request_model = models.Request.objects.create(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 658, in create
+    obj.save(force_insert=True, using=self.db)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/models.py", line 195, in save
+    super().save(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 814, in save
+    self.save_base(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 877, in save_base
+    updated = self._save_table(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 1020, in _save_table
+    results = self._do_insert(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 1061, in _do_insert
+    return manager._insert(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 1805, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/sql/compiler.py", line 1822, in execute_sql
+    cursor.execute(sql, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: relation "silk_request" does not exist
+LINE 1: INSERT INTO "silk_request" ("id", "path", "query_params", "r...
+                    ^
+
+[ERROR] 2025-07-17 01:00:07,633 django.server: "POST /api/dislogin HTTP/1.1" 500 145
+[INFO] 2025-07-17 01:00:21,854 django.utils.autoreload: Watching for file changes with StatReloader
+[ERROR] 2025-07-17 01:00:24,246 django.request: Internal Server Error: /api/dislogin
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedColumn: column Authentication_user.parent_vendor_id does not exist
+LINE 1: ...ser"."mobile", "Authentication_user"."user_type", "Authentic...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 89, in execute_sql
+    return self._execute_sql(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/sql/compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: column Authentication_user.parent_vendor_id does not exist
+LINE 1: ...ser"."mobile", "Authentication_user"."user_type", "Authentic...
+                                                             ^
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedColumn: column Authentication_user.parent_vendor_id does not exist
+LINE 1: ...ser"."mobile", "Authentication_user"."user_type", "Authentic...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/views.py", line 44, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 227, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 429, in run_validation
+    value = self.validate(value)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/Authentication/Serializer.py", line 86, in validate
+    data = super().validate(attrs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/serializers.py", line 54, in validate
+    self.user = authenticate(**authenticate_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/decorators/debug.py", line 42, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/__init__.py", line 77, in authenticate
+    user = backend.authenticate(request, **credentials)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/backends.py", line 46, in authenticate
+    user = UserModel._default_manager.get_by_natural_key(username)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 54, in get_by_natural_key
+    return self.get(**{self.model.USERNAME_FIELD: username})
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 633, in get
+    num = len(clone)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 380, in __len__
+    self._fetch_all()
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 1881, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 96, in execute_sql
+    query_dict['analysis'] = _explain_query(self.connection, q, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/sql.py", line 58, in _explain_query
+    cur.execute(prefixed_query, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: column Authentication_user.parent_vendor_id does not exist
+LINE 1: ...ser"."mobile", "Authentication_user"."user_type", "Authentic...
+                                                             ^
+
+[ERROR] 2025-07-17 01:00:24,283 django.server: "POST /api/dislogin HTTP/1.1" 500 145
+[INFO] 2025-07-17 01:00:33,448 django.utils.autoreload: /Users/waseemakram/Documents/Work/mobile-topup/Authentication/models.py changed, reloading.
+[INFO] 2025-07-17 01:00:33,908 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-17 01:41:40,134 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-17 01:41:58,371 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-17 01:42:03,358 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[INFO] 2025-07-17 01:42:39,983 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[INFO] 2025-07-17 02:08:16,667 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[INFO] 2025-07-17 02:18:54,996 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[INFO] 2025-07-17 12:04:29,420 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[INFO] 2025-07-17 13:07:25,721 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-17 13:08:01,320 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-17 13:08:05,240 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[INFO] 2025-07-17 13:52:57,622 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[INFO] 2025-07-17 14:08:10,108 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[INFO] 2025-07-17 14:09:21,036 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[INFO] 2025-07-17 14:19:24,723 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-17 14:24:56,437 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[INFO] 2025-07-17 14:40:02,197 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[INFO] 2025-07-17 14:55:27,795 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[INFO] 2025-07-17 15:11:55,414 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[INFO] 2025-07-17 15:12:25,055 django.server: "GET /api/wt/ HTTP/1.1" 200 130
+[INFO] 2025-07-17 15:12:41,590 django.server: "GET /api/wt/ HTTP/1.1" 200 130
+[INFO] 2025-07-19 02:10:22,405 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-19 02:10:53,679 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-19 02:11:01,642 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-19 02:11:26,828 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-19 02:11:29,397 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[INFO] 2025-07-19 02:25:11,154 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-19 02:28:57,266 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-19 02:29:00,381 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[WARNING] 2025-07-19 02:36:29,456 django.request: Not Found: /
+[WARNING] 2025-07-19 02:36:29,461 django.server: "GET / HTTP/1.1" 404 179
+[WARNING] 2025-07-19 02:36:29,559 django.request: Not Found: /favicon.ico
+[WARNING] 2025-07-19 02:36:29,565 django.server: "GET /favicon.ico HTTP/1.1" 404 179
+[INFO] 2025-07-19 02:51:04,720 django.server: "POST /api/dislogin HTTP/1.1" 200 241
+[INFO] 2025-07-19 03:36:07,679 django.utils.autoreload: /Users/waseemakram/Documents/Work/mobile-topup/DistributorAPI/urls.py changed, reloading.
+[INFO] 2025-07-19 03:36:08,396 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-23 13:29:50,180 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-23 13:30:23,547 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-23 13:31:26,036 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-23 13:31:39,709 django.utils.autoreload: Watching for file changes with StatReloader
+[ERROR] 2025-07-23 13:31:46,550 django.request: Internal Server Error: /api/dislogin
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedTable: relation "silk_request" does not exist
+LINE 1: INSERT INTO "silk_request" ("id", "path", "query_params", "r...
+                    ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/middleware.py", line 86, in __call__
+    self.process_request(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/middleware.py", line 142, in process_request
+    request_model = RequestModelFactory(request).construct_request_model()
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/model_factory.py", line 231, in construct_request_model
+    request_model = models.Request.objects.create(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 658, in create
+    obj.save(force_insert=True, using=self.db)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/models.py", line 195, in save
+    super().save(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 814, in save
+    self.save_base(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 877, in save_base
+    updated = self._save_table(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 1020, in _save_table
+    results = self._do_insert(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 1061, in _do_insert
+    return manager._insert(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 1805, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/sql/compiler.py", line 1822, in execute_sql
+    cursor.execute(sql, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: relation "silk_request" does not exist
+LINE 1: INSERT INTO "silk_request" ("id", "path", "query_params", "r...
+                    ^
+
+[ERROR] 2025-07-23 13:31:46,557 django.server: "POST /api/dislogin HTTP/1.1" 500 145
+[INFO] 2025-07-23 13:32:05,723 django.utils.autoreload: Watching for file changes with StatReloader
+[ERROR] 2025-07-23 13:32:09,377 django.request: Internal Server Error: /api/dislogin
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedTable: relation "silk_request" does not exist
+LINE 1: INSERT INTO "silk_request" ("id", "path", "query_params", "r...
+                    ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/middleware.py", line 86, in __call__
+    self.process_request(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/middleware.py", line 142, in process_request
+    request_model = RequestModelFactory(request).construct_request_model()
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/model_factory.py", line 231, in construct_request_model
+    request_model = models.Request.objects.create(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 658, in create
+    obj.save(force_insert=True, using=self.db)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/models.py", line 195, in save
+    super().save(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 814, in save
+    self.save_base(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 877, in save_base
+    updated = self._save_table(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 1020, in _save_table
+    results = self._do_insert(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 1061, in _do_insert
+    return manager._insert(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 1805, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/sql/compiler.py", line 1822, in execute_sql
+    cursor.execute(sql, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: relation "silk_request" does not exist
+LINE 1: INSERT INTO "silk_request" ("id", "path", "query_params", "r...
+                    ^
+
+[ERROR] 2025-07-23 13:32:09,381 django.server: "POST /api/dislogin HTTP/1.1" 500 145
+[ERROR] 2025-07-23 13:32:10,604 django.request: Internal Server Error: /api/dislogin
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedTable: relation "silk_request" does not exist
+LINE 1: INSERT INTO "silk_request" ("id", "path", "query_params", "r...
+                    ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/middleware.py", line 86, in __call__
+    self.process_request(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/middleware.py", line 142, in process_request
+    request_model = RequestModelFactory(request).construct_request_model()
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/model_factory.py", line 231, in construct_request_model
+    request_model = models.Request.objects.create(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 658, in create
+    obj.save(force_insert=True, using=self.db)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/silk/models.py", line 195, in save
+    super().save(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 814, in save
+    self.save_base(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 877, in save_base
+    updated = self._save_table(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 1020, in _save_table
+    results = self._do_insert(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/base.py", line 1061, in _do_insert
+    return manager._insert(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 1805, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/sql/compiler.py", line 1822, in execute_sql
+    cursor.execute(sql, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: relation "silk_request" does not exist
+LINE 1: INSERT INTO "silk_request" ("id", "path", "query_params", "r...
+                    ^
+
+[ERROR] 2025-07-23 13:32:10,614 django.server: "POST /api/dislogin HTTP/1.1" 500 145
+[INFO] 2025-07-23 13:32:23,480 django.utils.autoreload: /Users/waseemakram/Documents/Work/mobile-topup/DistributorAPI/settings.py changed, reloading.
+[INFO] 2025-07-23 13:32:24,048 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-23 13:32:30,440 django.utils.autoreload: /Users/waseemakram/Documents/Work/mobile-topup/DistributorAPI/settings.py changed, reloading.
+[INFO] 2025-07-23 13:32:30,890 django.utils.autoreload: Watching for file changes with StatReloader
+[INFO] 2025-07-23 13:32:40,307 django.utils.autoreload: /Users/waseemakram/Documents/Work/mobile-topup/DistributorAPI/settings.py changed, reloading.
+[INFO] 2025-07-23 13:32:40,745 django.utils.autoreload: Watching for file changes with StatReloader
+[ERROR] 2025-07-23 13:32:45,395 django.server: "POST /api/dislogin HTTP/1.1" 500 59
+[ERROR] 2025-07-23 13:33:15,380 django.server: "POST /api/dislogin HTTP/1.1" 500 59
+[INFO] 2025-07-23 13:33:19,974 django.utils.autoreload: Watching for file changes with StatReloader
+[ERROR] 2025-07-23 13:33:22,777 django.server: "POST /api/dislogin HTTP/1.1" 500 59
+[INFO] 2025-07-23 13:33:38,877 django.utils.autoreload: Watching for file changes with StatReloader
+[ERROR] 2025-07-23 13:33:41,934 django.server: "POST /api/dislogin HTTP/1.1" 500 59
+[INFO] 2025-07-23 13:34:19,641 django.utils.autoreload: Watching for file changes with StatReloader
+[ERROR] 2025-07-23 13:34:21,768 django.request: Internal Server Error: /api/dislogin
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+psycopg2.errors.UndefinedColumn: column Authentication_user.parent_vendor_id does not exist
+LINE 1: ...ser"."mobile", "Authentication_user"."user_type", "Authentic...
+                                                             ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/views.py", line 44, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 227, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework/serializers.py", line 429, in run_validation
+    value = self.validate(value)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/Authentication/Serializer.py", line 86, in validate
+    data = super().validate(attrs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/rest_framework_simplejwt/serializers.py", line 54, in validate
+    self.user = authenticate(**authenticate_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/views/decorators/debug.py", line 42, in sensitive_variables_wrapper
+    return func(*func_args, **func_kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/__init__.py", line 77, in authenticate
+    user = backend.authenticate(request, **credentials)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/backends.py", line 46, in authenticate
+    user = UserModel._default_manager.get_by_natural_key(username)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/contrib/auth/base_user.py", line 54, in get_by_natural_key
+    return self.get(**{self.model.USERNAME_FIELD: username})
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 633, in get
+    num = len(clone)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 380, in __len__
+    self._fetch_all()
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 1881, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/models/sql/compiler.py", line 1562, in execute_sql
+    cursor.execute(sql, params)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/Users/waseemakram/Documents/Work/mobile-topup/.venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 89, in _execute
+    return self.cursor.execute(sql, params)
+django.db.utils.ProgrammingError: column Authentication_user.parent_vendor_id does not exist
+LINE 1: ...ser"."mobile", "Authentication_user"."user_type", "Authentic...
+                                                             ^
+
+[ERROR] 2025-07-23 13:34:21,783 django.server: "POST /api/dislogin HTTP/1.1" 500 145
+[WARNING] 2025-07-23 13:36:21,647 django.request: Not Found: /v2/api/tfemxn/
+[WARNING] 2025-07-23 13:36:21,648 django.server: "POST /v2/api/tfemxn/ HTTP/1.1" 404 179
+[WARNING] 2025-07-23 13:36:30,476 django.request: Not Found: /v2/api/health
+[WARNING] 2025-07-23 13:36:30,477 django.server: "POST /v2/api/health HTTP/1.1" 404 179

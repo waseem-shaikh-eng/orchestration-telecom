@@ -1,0 +1,12 @@
+[Unit]
+Description=Gunicorn for MobileTopUp Django App
+After=network.target
+
+[Service]
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/html/mobile-topup
+ExecStart=/var/www/html/mobile-topup/venv/bin/gunicorn --workers 2 --threads 5 --bind unix:/run/gunicorn-mobile.sock MobileTopUp.wsgi:application
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,4 @@
+DistributorAPI/.env
+!**/migrations/__init__.py
+**/migrations/__pycache__
+**/__pycache__

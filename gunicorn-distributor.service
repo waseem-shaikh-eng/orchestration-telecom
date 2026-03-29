@@ -1,0 +1,12 @@
+[Unit]
+Description=Gunicorn for Distributor Django App
+After=network.target
+
+[Service]
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/html/distributor
+ExecStart=/var/www/html/mobile-topup/venv/bin/gunicorn --workers 5 --bind unix:/run/gunicorn-distributor.sock DistributorAPI.wsgi:application
+
+[Install]
+WantedBy=multi-user.target
